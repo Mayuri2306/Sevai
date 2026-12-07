@@ -9,7 +9,7 @@ import {
 import "@/App.css";
 
 const SOURCE_URL = "https://customer-assets-39nsmqrw.emergentagent.net/job_181628df-2b6d-45c4-b901-666e8d4e7444/artifacts/1270aa9f4125b364_lakshmi_sevai_website_with_logo.html";
-const BUSINESS_WHATSAPP = ""; // Add the verified number in one place before launch.
+const BUSINESS_WHATSAPP = "+91 88159 17136"; // Add the verified number in one place before launch.
 const images = {
   hero: "https://images.unsplash.com/photo-1722032393693-691b59565eaf?crop=entropy&cs=srgb&fm=jpg&q=85",
   flour: "https://images.unsplash.com/photo-1627485937980-221c88ac04f9?crop=entropy&cs=srgb&fm=jpg&q=85",
